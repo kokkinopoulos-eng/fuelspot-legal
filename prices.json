@@ -1,361 +1,361 @@
 {
- "date": "16/12/2026",
+ "date": "17/12/2026",
  "nomoi": [
   {
    "name": "Αττικης",
-   "unleaded95": 1.858,
-   "unleaded98": 2.157,
-   "diesel": 1.78,
-   "lpg": 1.249
+   "unleaded95": 1.859,
+   "unleaded98": 2.155,
+   "diesel": 1.77,
+   "lpg": 1.252
   },
   {
    "name": "Αιτωλιας και Ακαρνανιας",
-   "unleaded95": 1.9,
-   "unleaded98": 2.228,
-   "diesel": 1.848,
-   "lpg": 1.307
+   "unleaded95": 1.899,
+   "unleaded98": 2.226,
+   "diesel": 1.843,
+   "lpg": 1.31
   },
   {
    "name": "Αργολιδος",
    "unleaded95": 1.874,
-   "unleaded98": 2.196,
-   "diesel": 1.814,
-   "lpg": 1.274
+   "unleaded98": 2.178,
+   "diesel": 1.801,
+   "lpg": 1.273
   },
   {
    "name": "Αρκαδιας",
-   "unleaded95": 1.901,
-   "unleaded98": 2.225,
-   "diesel": 1.831,
-   "lpg": 1.285
+   "unleaded95": 1.9,
+   "unleaded98": 2.221,
+   "diesel": 1.823,
+   "lpg": 1.296
   },
   {
    "name": "Αρτης",
    "unleaded95": 1.883,
-   "unleaded98": 2.194,
-   "diesel": 1.854,
-   "lpg": 1.258
+   "unleaded98": 2.202,
+   "diesel": 1.851,
+   "lpg": 1.263
   },
   {
    "name": "Αχαϊας",
-   "unleaded95": 1.853,
-   "unleaded98": 2.183,
-   "diesel": 1.802,
-   "lpg": 1.306
+   "unleaded95": 1.855,
+   "unleaded98": 2.182,
+   "diesel": 1.793,
+   "lpg": 1.308
   },
   {
    "name": "Βοιωτιας",
-   "unleaded95": 1.87,
-   "unleaded98": 2.224,
-   "diesel": 1.828,
-   "lpg": 1.284
+   "unleaded95": 1.868,
+   "unleaded98": 2.217,
+   "diesel": 1.816,
+   "lpg": 1.291
   },
   {
    "name": "Γρεβενων",
    "unleaded95": 1.899,
-   "unleaded98": 2.272,
-   "diesel": 1.847,
-   "lpg": 1.297
+   "unleaded98": 2.294,
+   "diesel": 1.832,
+   "lpg": 1.294
   },
   {
    "name": "Δραμας",
    "unleaded95": 1.87,
    "unleaded98": 2.181,
-   "diesel": 1.819,
-   "lpg": 1.264
+   "diesel": 1.808,
+   "lpg": 1.267
   },
   {
    "name": "Δωδεκανησου",
-   "unleaded95": 2.021,
-   "unleaded98": 2.304,
-   "diesel": 1.965,
-   "lpg": 1.471
+   "unleaded95": 2.019,
+   "unleaded98": 2.303,
+   "diesel": 1.957,
+   "lpg": 1.473
   },
   {
    "name": "Εβρου",
-   "unleaded95": 1.888,
-   "unleaded98": 2.185,
-   "diesel": 1.825,
+   "unleaded95": 1.885,
+   "unleaded98": 2.187,
+   "diesel": 1.816,
    "lpg": 1.307
   },
   {
    "name": "Ευβοιας",
-   "unleaded95": 1.917,
+   "unleaded95": 1.915,
    "unleaded98": 2.205,
-   "diesel": 1.836,
-   "lpg": 1.314
+   "diesel": 1.822,
+   "lpg": 1.316
   },
   {
    "name": "Ευρυτανιας",
-   "unleaded95": 1.934,
-   "unleaded98": 2.279,
-   "diesel": 1.911,
+   "unleaded95": 1.937,
+   "unleaded98": 2.282,
+   "diesel": 1.899,
    "lpg": 1.402
   },
   {
    "name": "Ζακυνθου",
    "unleaded95": 1.902,
-   "unleaded98": 2.207,
-   "diesel": 1.86,
+   "unleaded98": 2.193,
+   "diesel": 1.848,
    "lpg": 1.331
   },
   {
    "name": "Ηλειας",
-   "unleaded95": 1.877,
-   "unleaded98": 2.208,
-   "diesel": 1.799,
-   "lpg": 1.262
+   "unleaded95": 1.876,
+   "unleaded98": 2.192,
+   "diesel": 1.785,
+   "lpg": 1.264
   },
   {
    "name": "Ημαθιας",
    "unleaded95": 1.823,
-   "unleaded98": 2.122,
-   "diesel": 1.778,
-   "lpg": 1.242
+   "unleaded98": 2.115,
+   "diesel": 1.769,
+   "lpg": 1.251
   },
   {
    "name": "Ηρακλειου",
-   "unleaded95": 1.936,
-   "unleaded98": 2.168,
-   "diesel": 1.867,
-   "lpg": 1.357
+   "unleaded95": 1.931,
+   "unleaded98": 2.165,
+   "diesel": 1.853,
+   "lpg": 1.354
   },
   {
    "name": "Θεσπρωτιας",
-   "unleaded95": 1.875,
-   "unleaded98": 2.231,
-   "diesel": 1.812,
+   "unleaded95": 1.876,
+   "unleaded98": 2.222,
+   "diesel": 1.81,
    "lpg": 1.329
   },
   {
    "name": "Θεσσαλονικης",
    "unleaded95": 1.849,
-   "unleaded98": 2.144,
-   "diesel": 1.783,
-   "lpg": 1.273
+   "unleaded98": 2.137,
+   "diesel": 1.776,
+   "lpg": 1.275
   },
   {
    "name": "Ιωαννινων",
    "unleaded95": 1.839,
-   "unleaded98": 2.223,
-   "diesel": 1.809,
-   "lpg": 1.236
+   "unleaded98": 2.221,
+   "diesel": 1.797,
+   "lpg": 1.242
   },
   {
    "name": "Καβαλας",
-   "unleaded95": 1.877,
-   "unleaded98": 2.176,
-   "diesel": 1.812,
-   "lpg": 1.272
+   "unleaded95": 1.878,
+   "unleaded98": 2.174,
+   "diesel": 1.803,
+   "lpg": 1.276
   },
   {
    "name": "Καρδιτσης",
-   "unleaded95": 1.892,
-   "unleaded98": 2.196,
-   "diesel": 1.82,
-   "lpg": 1.27
+   "unleaded95": 1.893,
+   "unleaded98": 2.192,
+   "diesel": 1.812,
+   "lpg": 1.273
   },
   {
    "name": "Καστοριας",
    "unleaded95": 1.854,
-   "unleaded98": 2.149,
-   "diesel": 1.794,
-   "lpg": 1.249
+   "unleaded98": 2.156,
+   "diesel": 1.784,
+   "lpg": 1.254
   },
   {
    "name": "Κερκυρας",
-   "unleaded95": 1.937,
-   "unleaded98": 2.256,
-   "diesel": 1.903,
+   "unleaded95": 1.935,
+   "unleaded98": 2.273,
+   "diesel": 1.887,
    "lpg": 1.425
   },
   {
    "name": "Κεφαλληνιας",
-   "unleaded95": 1.981,
-   "unleaded98": 2.267,
-   "diesel": 1.978,
-   "lpg": 1.356
+   "unleaded95": 1.982,
+   "unleaded98": 2.261,
+   "diesel": 1.958,
+   "lpg": 1.376
   },
   {
    "name": "Κιλκις",
    "unleaded95": 1.876,
-   "unleaded98": 2.229,
-   "diesel": 1.835,
-   "lpg": 1.231
+   "unleaded98": 2.227,
+   "diesel": 1.821,
+   "lpg": 1.255
   },
   {
    "name": "Κοζανης",
    "unleaded95": 1.842,
-   "unleaded98": 2.144,
-   "diesel": 1.809,
-   "lpg": 1.255
+   "unleaded98": 2.139,
+   "diesel": 1.798,
+   "lpg": 1.252
   },
   {
    "name": "Κορινθιας",
    "unleaded95": 1.858,
-   "unleaded98": 2.188,
-   "diesel": 1.792,
+   "unleaded98": 2.18,
+   "diesel": 1.777,
    "lpg": 1.299
   },
   {
    "name": "Κυκλαδων",
-   "unleaded95": 2.16,
-   "unleaded98": 2.439,
-   "diesel": 2.145,
-   "lpg": 1.397
+   "unleaded95": 2.158,
+   "unleaded98": 2.433,
+   "diesel": 2.143,
+   "lpg": 1.387
   },
   {
    "name": "Λακωνιας",
-   "unleaded95": 1.889,
-   "unleaded98": 2.234,
-   "diesel": 1.859,
-   "lpg": 1.28
+   "unleaded95": 1.888,
+   "unleaded98": 2.229,
+   "diesel": 1.85,
+   "lpg": 1.289
   },
   {
    "name": "Λαρισης",
-   "unleaded95": 1.88,
-   "unleaded98": 2.161,
-   "diesel": 1.838,
-   "lpg": 1.272
+   "unleaded95": 1.878,
+   "unleaded98": 2.149,
+   "diesel": 1.831,
+   "lpg": 1.275
   },
   {
    "name": "Λασιθιου",
    "unleaded95": 1.895,
-   "unleaded98": 2.186,
-   "diesel": 1.891,
+   "unleaded98": 2.183,
+   "diesel": 1.888,
    "lpg": 1.333
   },
   {
    "name": "Λεσβου",
    "unleaded95": 1.983,
-   "unleaded98": 2.232,
-   "diesel": 1.939,
+   "unleaded98": 2.265,
+   "diesel": 1.933,
    "lpg": 1.314
   },
   {
    "name": "Λευκαδος",
-   "unleaded95": 1.959,
+   "unleaded95": 1.958,
    "unleaded98": 2.225,
-   "diesel": 1.896,
+   "diesel": 1.888,
    "lpg": 1.223
   },
   {
    "name": "Μαγνησιας",
-   "unleaded95": 1.914,
-   "unleaded98": 2.23,
-   "diesel": 1.862,
-   "lpg": 1.26
+   "unleaded95": 1.913,
+   "unleaded98": 2.226,
+   "diesel": 1.857,
+   "lpg": 1.263
   },
   {
    "name": "Μεσσηνιας",
-   "unleaded95": 1.895,
-   "unleaded98": 2.198,
-   "diesel": 1.84,
-   "lpg": 1.312
+   "unleaded95": 1.896,
+   "unleaded98": 2.194,
+   "diesel": 1.819,
+   "lpg": 1.318
   },
   {
    "name": "Ξανθης",
-   "unleaded95": 1.884,
-   "unleaded98": 2.216,
-   "diesel": 1.809,
+   "unleaded95": 1.886,
+   "unleaded98": 2.212,
+   "diesel": 1.803,
    "lpg": 1.214
   },
   {
    "name": "Πελλης",
-   "unleaded95": 1.863,
-   "unleaded98": 2.139,
-   "diesel": 1.805,
-   "lpg": 1.277
+   "unleaded95": 1.866,
+   "unleaded98": 2.13,
+   "diesel": 1.796,
+   "lpg": 1.288
   },
   {
    "name": "Πιεριας",
    "unleaded95": 1.856,
    "unleaded98": 2.136,
-   "diesel": 1.794,
-   "lpg": 1.286
+   "diesel": 1.785,
+   "lpg": 1.288
   },
   {
    "name": "Πρεβεζης",
-   "unleaded95": 1.874,
-   "unleaded98": 2.166,
-   "diesel": 1.844,
-   "lpg": 1.256
+   "unleaded95": 1.873,
+   "unleaded98": 2.135,
+   "diesel": 1.824,
+   "lpg": 1.259
   },
   {
    "name": "Ρεθυμνης",
-   "unleaded95": 1.91,
-   "unleaded98": 2.218,
-   "diesel": 1.85,
-   "lpg": 1.364
+   "unleaded95": 1.909,
+   "unleaded98": 2.21,
+   "diesel": 1.844,
+   "lpg": 1.37
   },
   {
    "name": "Ροδοπης",
-   "unleaded95": 1.911,
-   "unleaded98": 2.2,
-   "diesel": 1.852,
-   "lpg": 1.257
+   "unleaded95": 1.907,
+   "unleaded98": 2.18,
+   "diesel": 1.844,
+   "lpg": 1.27
   },
   {
    "name": "Σαμου",
-   "unleaded95": 1.912,
-   "unleaded98": 2.1,
-   "diesel": 1.87,
+   "unleaded95": 1.904,
+   "unleaded98": 2.091,
+   "diesel": 1.86,
    "lpg": 1.288
   },
   {
    "name": "Σερρων",
-   "unleaded95": 1.869,
-   "unleaded98": 2.181,
-   "diesel": 1.827,
-   "lpg": 1.27
+   "unleaded95": 1.868,
+   "unleaded98": 2.18,
+   "diesel": 1.811,
+   "lpg": 1.268
   },
   {
    "name": "Τρικαλων",
-   "unleaded95": 1.9,
+   "unleaded95": 1.899,
    "unleaded98": 2.177,
-   "diesel": 1.82,
-   "lpg": 1.281
+   "diesel": 1.811,
+   "lpg": 1.287
   },
   {
    "name": "Φθιωτιδος",
    "unleaded95": 1.89,
-   "unleaded98": 2.255,
-   "diesel": 1.853,
+   "unleaded98": 2.258,
+   "diesel": 1.842,
    "lpg": 1.296
   },
   {
    "name": "Φλωρινης",
-   "unleaded95": 1.867,
-   "unleaded98": 2.222,
-   "diesel": 1.877,
+   "unleaded95": 1.864,
+   "unleaded98": 2.208,
+   "diesel": 1.855,
    "lpg": 1.303
   },
   {
    "name": "Φωκιδος",
-   "unleaded95": 1.915,
-   "unleaded98": 2.265,
-   "diesel": 1.899,
+   "unleaded95": 1.916,
+   "unleaded98": 2.266,
+   "diesel": 1.879,
    "lpg": 1.336
   },
   {
    "name": "Χαλκιδικης",
    "unleaded95": 1.892,
-   "unleaded98": 2.255,
-   "diesel": 1.859,
-   "lpg": 1.273
+   "unleaded98": 2.248,
+   "diesel": 1.851,
+   "lpg": 1.278
   },
   {
    "name": "Χανιων",
    "unleaded95": 1.874,
-   "unleaded98": 2.181,
-   "diesel": 1.846,
-   "lpg": 1.365
+   "unleaded98": 2.178,
+   "diesel": 1.835,
+   "lpg": 1.373
   },
   {
    "name": "Χιου",
-   "unleaded95": 1.91,
+   "unleaded95": 1.909,
    "unleaded98": 2.324,
-   "diesel": 1.827,
+   "diesel": 1.817,
    "lpg": 1.439
   }
  ]
